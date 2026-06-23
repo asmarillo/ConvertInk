@@ -107,13 +107,3 @@ MarkItDown is a trademark of Microsoft Corporation. This application is an indep
 
 ---
 
-## Checklist disponibilità da fare tu prima di pubblicare
-
-Non posso verificare in tempo reale, quindi prima di fissare il nome fai questi controlli manuali:
-
-- **GitHub**: cerca `github.com/<tuo-username>/<nome>` e la ricerca globale su github.com per evitare omonimie con repo popolari.
-- **PyPI** (se pubblicherai un pacchetto Python): `pypi.org/project/<nome>` — deve dare 404.
-- **npm** (se TypeScript/JS): `npmjs.com/package/<nome>` — deve dare "package not found".
-- **Domini**: controlla `.dev`, `.io`, `.app`, `.com` su un registrar (es. Namecheap, Porkbun). Per un progetto personale spesso basta `<nome>.dev` o usare GitHub Pages.
-- **Google**: `"<nome>" markdown` per vedere se esiste già qualcosa con quel nome nel mondo conversione documenti.
-- **Reddit / HN**: cerca il nome per evitare di pestare i piedi a un progetto community esistente.
